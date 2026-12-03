@@ -1,0 +1,6 @@
+filecoin-storage
+*.ptar
+node_modules
+sidecar/index*.json
+sidecar/timings*.jsonl
+sidecar/sidecar.log

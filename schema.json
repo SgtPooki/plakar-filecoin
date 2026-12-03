@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Plakar Filecoin Storage Connector Config",
+  "type": "object",
+  "required": ["location"],
+  "properties": {
+    "location": { "type": "string", "pattern": "^filecoin://" },
+    "sidecar": { "type": "string", "description": "URL of the local sidecar, default http://127.0.0.1:7878" }
+  }
+}

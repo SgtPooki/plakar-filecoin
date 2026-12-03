@@ -1,0 +1,10 @@
+name: filecoin
+display_name: Filecoin
+description: Store a Kloset on Filecoin warm storage
+homepage: https://filecoin.cloud
+license: MIT
+connectors:
+  - type: storage
+    executable: ./filecoin-storage
+    validator: ./schema.json
+    protocols: [filecoin]
